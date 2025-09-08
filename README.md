@@ -12,3 +12,6 @@ python3 euroc_image_publisher.py \
   --qos-reliability reliable \
   --qos-depth 10
 
+
+
+python3 video_publisher.py /root/Datasets/Tello_5.mp4
